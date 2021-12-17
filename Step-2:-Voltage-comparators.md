@@ -1,3 +1,3 @@
-
+<img src="https://content.instructables.com/ORIG/FE8/C3KM/KX8Z7B7X/FE8C3KMKX8Z7B7X.png?auto=webp&frame=1&fit=bounds&md=ac989c323e3ef9adb4074e413760ed1e" width="500" height="400">
 
 There are 4 operational amplifiers inside the circuit that are utilized as voltage comparators. Two of them take as input the analog signals deriving from the sensors and they are used to determine if their respective voltage values exceed the threshold ones, set due to resistive dividers; if this happens, a high logic value will occur as output of each amplifier. Moreover an AND logic gate is used to determine if the two conditions occur simultaneously. The other two op-amps instead are utilized inside RC circuits to allow the net to introduce timing mechanisms, in particular to have logic 1s as output after 5 seconds or 100 ms have passed, depending on the RC circuit time constant (a value that we can change acting on the resistance and on the capacity of the capacitor).
