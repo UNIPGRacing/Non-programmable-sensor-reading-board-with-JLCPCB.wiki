@@ -1,0 +1,3 @@
+<img src="https://content.instructables.com/ORIG/F2R/VIDO/KX8Z7B80/F2RVIDOKX8Z7B80.png?auto=webp&frame=1&fit=bounds&md=24aa825c4a8fc32638e45c65687672ac" width="600" height="400">
+
+Afterwards three transistors have been inserted, two BJTs and one MOSFET, used as electrically controlled switches. Two of them, NPN type, have been placed inside the RC circuit that has to measure a 5 second time-span and in particular they are used to regulate the capacitor’s charge/discharge cycle. Finally the third transistor (nMOS) is used to control the opening/closing of the out relay that has the purpose to electrically connect and so to supply the entire system inside which the board is placed. 
